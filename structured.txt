@@ -1,0 +1,10 @@
+Structured, company-wide guideline for writing clean code
+
+1. Code Formatting & Style
+2. Structure & Organization
+3. Comments & Documentation
+4. Naming Conventions
+5. Error Handling
+6. Testing & Quality Assurance
+7. Version Control Practices
+8. Performance & Security
